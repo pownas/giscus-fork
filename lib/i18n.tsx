@@ -70,14 +70,15 @@ export const availableLanguages = {
   pt: 'Português',
   ro: 'Română',
   ru: 'Русский',
+  sv: 'Svenska',
   th: 'ภาษาไทย',
   tr: 'Türkçe',
-  vi: 'Việt Nam',
   uk: 'Українська',
   uz: "O'zbek",
+  vi: 'Việt Nam',
   'zh-CN': '简体中文',
-  'zh-TW': '繁體中文',
   'zh-HK': '香港繁體',
+  'zh-TW': '繁體中文',
 } as const;
 
 export const rtlLanguages = new Set(['ar', 'fa', 'he']);
@@ -166,21 +167,22 @@ const dateFormatters: Record<AvailableLanguage, Intl.DateTimeFormat> = {
   id: new Intl.DateTimeFormat('id', dateFormat),
   it: new Intl.DateTimeFormat('it', dateFormat),
   ja: new Intl.DateTimeFormat('ja', dateFormat),
+  kh: new Intl.DateTimeFormat('kh', dateFormat),
+  ko: new Intl.DateTimeFormat('ko', dateFormat),
   nl: new Intl.DateTimeFormat('nl', dateFormat),
   pl: new Intl.DateTimeFormat('pl', dateFormat),
   pt: new Intl.DateTimeFormat('pt', dateFormat),
-  kh: new Intl.DateTimeFormat('kh', dateFormat),
-  ko: new Intl.DateTimeFormat('ko', dateFormat),
   ro: new Intl.DateTimeFormat('ro', dateFormat),
   ru: new Intl.DateTimeFormat('ru', dateFormat),
+  sv: new Intl.DateTimeFormat('sv', dateFormat),
   th: new Intl.DateTimeFormat('th', dateFormat),
   tr: new Intl.DateTimeFormat('tr', dateFormat),
-  vi: new Intl.DateTimeFormat('vi', dateFormat),
   uk: new Intl.DateTimeFormat('uk', dateFormat),
   uz: new Intl.DateTimeFormat('uz', dateFormat),
+  vi: new Intl.DateTimeFormat('vi', dateFormat),
   'zh-CN': new Intl.DateTimeFormat('zh-CN', dateFormat),
-  'zh-TW': new Intl.DateTimeFormat('zh-TW', dateFormat),
   'zh-HK': new Intl.DateTimeFormat('zh-HK', dateFormat),
+  'zh-TW': new Intl.DateTimeFormat('zh-TW', dateFormat),
 };
 
 const shortDateFormat: Intl.DateTimeFormatOptions = {
@@ -216,14 +218,15 @@ const shortDateFormatters: Record<AvailableLanguage, Intl.DateTimeFormat> = {
   pt: new Intl.DateTimeFormat('pt', shortDateFormat),
   ro: new Intl.DateTimeFormat('ro', shortDateFormat),
   ru: new Intl.DateTimeFormat('ru', shortDateFormat),
+  sv: new Intl.DateTimeFormat('sv', shortDateFormat),
   th: new Intl.DateTimeFormat('th', shortDateFormat),
   tr: new Intl.DateTimeFormat('tr', shortDateFormat),
-  vi: new Intl.DateTimeFormat('vi', shortDateFormat),
   uk: new Intl.DateTimeFormat('uk', shortDateFormat),
   uz: new Intl.DateTimeFormat('uz', shortDateFormat),
+  vi: new Intl.DateTimeFormat('vi', shortDateFormat),
   'zh-CN': new Intl.DateTimeFormat('zh-CN', shortDateFormat),
-  'zh-TW': new Intl.DateTimeFormat('zh-TW', shortDateFormat),
   'zh-HK': new Intl.DateTimeFormat('zh-HK', shortDateFormat),
+  'zh-TW': new Intl.DateTimeFormat('zh-TW', shortDateFormat),
 };
 
 const shortDateYearFormat: Intl.DateTimeFormatOptions = {
@@ -260,14 +263,15 @@ const shortDateYearFormatters: Record<AvailableLanguage, Intl.DateTimeFormat> = 
   pt: new Intl.DateTimeFormat('pt', shortDateYearFormat),
   ro: new Intl.DateTimeFormat('ro', shortDateYearFormat),
   ru: new Intl.DateTimeFormat('ru', shortDateYearFormat),
+  sv: new Intl.DateTimeFormat('sv', shortDateYearFormat),
   th: new Intl.DateTimeFormat('th', shortDateYearFormat),
   tr: new Intl.DateTimeFormat('tr', shortDateYearFormat),
-  vi: new Intl.DateTimeFormat('vi', shortDateYearFormat),
   uk: new Intl.DateTimeFormat('uk', shortDateYearFormat),
   uz: new Intl.DateTimeFormat('uz', shortDateYearFormat),
+  vi: new Intl.DateTimeFormat('vi', shortDateYearFormat),
   'zh-CN': new Intl.DateTimeFormat('zh-CN', shortDateYearFormat),
-  'zh-TW': new Intl.DateTimeFormat('zh-TW', shortDateYearFormat),
   'zh-HK': new Intl.DateTimeFormat('zh-HK', shortDateYearFormat),
+  'zh-TW': new Intl.DateTimeFormat('zh-TW', shortDateYearFormat),
 };
 
 const relativeTimeFormat: Intl.RelativeTimeFormatOptions = {
@@ -304,14 +308,15 @@ const relativeTimeFormatters: Record<AvailableLanguage, Intl.RelativeTimeFormat>
   pt: new Intl.RelativeTimeFormat('pt', relativeTimeFormat),
   ro: new Intl.RelativeTimeFormat('ro', relativeTimeFormat),
   ru: new Intl.RelativeTimeFormat('ru', relativeTimeFormat),
+  sv: new Intl.RelativeTimeFormat('sv', relativeTimeFormat),
   th: new Intl.RelativeTimeFormat('th', relativeTimeFormat),
   tr: new Intl.RelativeTimeFormat('tr', relativeTimeFormat),
-  vi: new Intl.RelativeTimeFormat('vi', relativeTimeFormat),
   uk: new Intl.RelativeTimeFormat('uk', relativeTimeFormat),
   uz: new Intl.RelativeTimeFormat('uz', relativeTimeFormat),
+  vi: new Intl.RelativeTimeFormat('vi', relativeTimeFormat),
   'zh-CN': new Intl.RelativeTimeFormat('zh-CN', relativeTimeFormat),
-  'zh-TW': new Intl.RelativeTimeFormat('zh-TW', relativeTimeFormat),
   'zh-HK': new Intl.RelativeTimeFormat('zh-HK', relativeTimeFormat),
+  'zh-TW': new Intl.RelativeTimeFormat('zh-TW', relativeTimeFormat),
 };
 
 export function useDateFormatter() {

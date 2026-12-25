@@ -105,14 +105,15 @@ READMEは下記の言語で参照できます:
 - [Português](README.pt.md)
 - [Română](README.ro.md)
 - [Русский](README.ru.md)
+- [Svenska](README.sv.md)
 - [ภาษาไทย](README.th.md)
 - [Türkçe](README.tr.md)
-- [Tiếng Việt](README.vi.md)
 - [Українська](README.uk.md)
 - [O'zbek](README.uz.md)
+- [Tiếng Việt](README.vi.md)
 - [简体中文](README.zh-CN.md)
-- [繁體中文](README.zh-TW.md)
 - [香港繁體](README.zh-HK.md)
+- [繁體中文](README.zh-TW.md)
 
 [![Powered by Vercel](public/powered-by-vercel.svg)][vercel]
 
